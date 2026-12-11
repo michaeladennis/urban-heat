@@ -32,7 +32,7 @@ The data files are not stored in this repository. To run the notebook, create a 
 
 - **Urban area boundaries:** Download the 2026 Urban Areas shapefile from the [Census TIGER/Line website](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.2026.html) and place the `tl_2026_us_uac20` folder in `data/`.
 - **Venue data:** `la28-facilities.csv`, which lists each venue's name, sports and coordinates. The file was provided by the EDS 220 instructors, who compiled it from the LA28 venues page and Wikipedia. It is available through the EDS 220 course materials.
-- **Landsat surface temperature:** No download needed. The notebook streams Landsat Collection 2 Level-2 data (surface temperature band `lwir11`) directly from the Microsoft Planetary Computer.
+- **Landsat surface temperature:** No download needed. The notebook accesses and downloads Landsat Collection 2 Level-2 data (surface temperature band `lwir11`) directly from the Microsoft Planetary Computer.
 
 ## References
 1. LA Coliseum. (2017, September 15). 2028 Summer Olympics to be held at "the greatest stadium in the world." Los Angeles Coliseum. https://www.lacoliseum.com/2028-summer-olympics-to-be-held-at-the-greatest-stadium-in-the-world/
